@@ -13,19 +13,137 @@
     <title>Simple Product Page</title>
 
     <style>
-        * {
+     * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
         font-family: 'Popins', sans-serif;
         font-size: 20px;
+        color: black;
       }
 
       body {
         height: 100vh;
+        font-size: 14px;
       }
 
 
+      .product{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .sneakers img{
+        width: 70%;
+        padding: 4rem;
+        margin: 2rem 5rem;
+        border: 1px solid gray;
+        border-radius: 30px;
+      }
+
+
+      .breadcrumbs {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 3rem;
+        padding-top: 1rem;
+        padding-bottom: 2rem;
+        font-size: 12px;
+      }
+      .breadcrumbs a{
+        font-size: 0.7rem;
+        color: black;
+        text-decoration: none;
+      }
+      .breadcrumbs span{
+        font-size: 0.7rem;
+        color: gray;
+        text-decoration: none;
+      }
+
+
+
+      .product-name h3{
+        font-size: 2rem;
+        padding-bottom: 1.5rem;
+      }
+
+
+      .content p{
+        font-size: 0.9rem;
+        padding-bottom: 2rem;
+      }
+      .highlights li{
+        font-size: 0.9rem;
+        padding-bottom: 4px;
+        list-style-position: inside;
+      }
+      .highlights li::marker{
+        font-size: 15px;
+        color: #333333;
+      }
+      .highlights ul{
+        padding-bottom: 3rem;
+      }
+
+
+
+      .information{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        padding-top: 1rem;
+        padding-left: 3rem;
+        width: 50%;
+        height: 12%;
+        margin: 0 2rem;
+        background-color: #E2E2E2;
+        border-radius: 20px;
+      }
+      .information h2{
+        font-size: 0.9rem;
+        color: #333333;
+        font-weight: 700;
+        padding-bottom: 0.3rem;
+      }
+      .information p{
+        font-size: 0.8rem;
+      }
+      .information .price p{
+        font-size: 2rem;
+        font-weight: 600;
+        padding-bottom: 0.5rem;
+      }
+
+
+
+      .buttons{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding-top: 4rem;
+        width: 40%;
+      }
+      .buttons .add-button {
+        font-size: 0.8rem;
+        background-color: #333333;
+        color: white;
+        width: 90%;
+        height: 90%;
+        padding-left: 0.7rem;
+        padding-top: 0.4rem;
+        border-radius: 13px;
+      }
+
+      .buttons .wishlist-button {
+        font-size: 0.8rem;
+        width: 100%;
+        height: 90%;
+        padding: 0.6rem;
+        padding-left: 1rem;
+        border: 1px solid gray;
+        border-radius: 13px;
+      }
 
     </style>
 </head>
@@ -44,13 +162,13 @@
             </nav>
 
             <div class="product-name">
-                <h3>New Balance 574 Classic</h3>
+                <h3>New Balance <br> 574 Classic</h3>
             </div>
 
 
             <div class="content">
-                <p>New Balance 574 — iconic retro-style sneakers with a suede and textile upper. 
-                    Equipped with ENCAP cushioning for comfort and a durable rubber outsole. 
+                <p>New Balance 574 — iconic retro-style sneakers with a suede and textile upper. <br> 
+                    Equipped with ENCAP cushioning for comfort and a durable rubber outsole. <br> 
                     Perfect for everyday wear.</p>
             </div>
 
@@ -67,11 +185,11 @@
 
             <div class="information">
                 <div class="color">
-                    <p>COLOR</p>
-                    <p>light beige (cream/off-white)</p>
+                    <h2>color</h2>
+                    <p>light beige</p>
                 </div>
                 <div class="size">
-                    <p>SIZE</p>
+                    <h2>size</h2>
                     <p>39</p>
                 </div>
                 <div class="price">
